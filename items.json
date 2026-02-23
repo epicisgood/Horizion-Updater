@@ -17,7 +17,6 @@
     { "name": "Cherry", "image": "../../images/Seeds/Cherry.webp" }
   ],
   "Gears": [
-    { "name": "Gears", "image": "../../images/Gears/Gears.webp" },
     { "name": "Watering Can", "image": "../../images/Gears/Watering Can.webp" },
     { "name": "Basic Sprinkler", "image": "../../images/Gears/Basic Sprinkler.webp" },
     { "name": "Harvest Bell", "image": "../../images/Gears/Harvest Bell.webp" },
