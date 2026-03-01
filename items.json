@@ -24,7 +24,8 @@
     { "name": "Harvest Bell", "image": "../../images/Gears/Harvest Bell.webp" },
     { "name": "Turbo Sprinkler", "image": "../../images/Gears/Turbo Sprinkler.webp" },
     { "name": "Favorite Tool", "image": "../../images/Gears/Favorite Tool.webp" },
-    { "name": "Super Sprinkler", "image": "../../images/Gears/Super Sprinkler.webp" }
+    { "name": "Super Sprinkler", "image": "../../images/Gears/Super Sprinkler.webp" },
+    { "name": "Trowel", "image": "../../images/Seeds/Trowel.webp" }
   ],
   "message": "Share macro since its op!"
 }
