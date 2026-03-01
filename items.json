@@ -14,7 +14,9 @@
     { "name": "Plum", "image": "../../images/Seeds/Plum.webp" },
     { "name": "Potato", "image": "../../images/Seeds/Potato.webp" },
     { "name": "Cabbage", "image": "../../images/Seeds/Cabbage.webp" },
-    { "name": "Cherry", "image": "../../images/Seeds/Cherry.webp" }
+    { "name": "Cherry", "image": "../../images/Seeds/Cherry.webp" },
+    { "name": "Bamboo", "image": "../../images/Seeds/Bamboo.webp" },
+    { "name": "Mango", "image": "../../images/Seeds/Mango.webp" }
   ],
   "Gears": [
     { "name": "Watering Can", "image": "../../images/Gears/Watering Can.webp" },
