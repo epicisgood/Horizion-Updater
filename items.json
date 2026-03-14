@@ -16,7 +16,9 @@
     { "name": "Cabbage", "image": "../../images/Seeds/Cabbage.webp" },
     { "name": "Cherry", "image": "../../images/Seeds/Cherry.webp" },
     { "name": "Bamboo", "image": "../../images/Seeds/Bamboo.webp" },
-    { "name": "Mango", "image": "../../images/Seeds/Mango.webp" }
+    { "name": "Mango", "image": "../../images/Seeds/Mango.webp" },
+    { "name": "Watermelon", "image": "../../images/Seeds/Watermelon.webp" },
+    { "name": "Pineapple", "image": "../../images/Seeds/Pineapple.webp" }
   ],
   "Gears": [
     { "name": "Watering Can", "image": "../../images/Gears/Watering Can.webp" },
@@ -25,7 +27,8 @@
     { "name": "Turbo Sprinkler", "image": "../../images/Gears/Turbo Sprinkler.webp" },
     { "name": "Favorite Tool", "image": "../../images/Gears/Favorite Tool.webp" },
     { "name": "Super Sprinkler", "image": "../../images/Gears/Super Sprinkler.webp" },
-    { "name": "Trowel", "image": "../../images/Seeds/Trowel.webp" }
+    { "name": "Trowel", "image": "../../images/Seeds/Trowel.webp" },
+    { "name": "Reverter", "image": "../../images/Seeds/Reverter.webp" }
   ],
   "message": "Share macro since its op!"
 }
