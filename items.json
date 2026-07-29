@@ -27,8 +27,9 @@
     { "name": "Turbo Sprinkler", "image": "../../images/Gears/Turbo Sprinkler.webp" },
     { "name": "Favorite Tool", "image": "../../images/Gears/Favorite Tool.webp" },
     { "name": "Super Sprinkler", "image": "../../images/Gears/Super Sprinkler.webp" },
-    { "name": "Trowel", "image": "../../images/Seeds/Trowel.webp" },
-    { "name": "Reverter", "image": "../../images/Seeds/Reverter.webp" }
+    { "name": "Magnifying Glass", "image": "../../images/Gears/Magnifying Glass.webp" },
+    { "name": "Reverter", "image": "../../images/Seeds/Reverter.webp" }, 
+    { "name": "Super Watering Can", "image": "../../images/Gears/Super Watering Can.webp" }
   ],
   "message": "Share macro since its op!"
-}
+}    
