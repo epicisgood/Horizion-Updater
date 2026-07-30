@@ -1,14 +1,17 @@
 {
   "Seeds": [
     { "name": "Carrot", "image": "../../images/Seeds/Carrot.webp" },
+    { "name": "Cauliflower", "image": "../../images/Seeds/Cauliflower.webp" },
     { "name": "Corn", "image": "../../images/Seeds/Corn.webp" },
     { "name": "Onion", "image": "../../images/Seeds/Onion.webp" },
     { "name": "Strawberry", "image": "../../images/Seeds/Strawberry.webp" },
     { "name": "Mushroom", "image": "../../images/Seeds/Mushroom.webp" },
     { "name": "Beetroot", "image": "../../images/Seeds/Beetroot.webp" },
+    { "name": "Blueberry", "image": "../../images/Seeds/Blueberry.webp" },
     { "name": "Tomato", "image": "../../images/Seeds/Tomato.webp" },
     { "name": "Apple", "image": "../../images/Seeds/Apple.webp" },
     { "name": "Rose", "image": "../../images/Seeds/Rose.webp" },
+    { "name": "Chestnut", "image": "../../images/Seeds/Chestnut.webp" },
     { "name": "Wheat", "image": "../../images/Seeds/Wheat.webp" },
     { "name": "Banana", "image": "../../images/Seeds/Banana.webp" },
     { "name": "Plum", "image": "../../images/Seeds/Plum.webp" },
@@ -18,7 +21,8 @@
     { "name": "Bamboo", "image": "../../images/Seeds/Bamboo.webp" },
     { "name": "Mango", "image": "../../images/Seeds/Mango.webp" },
     { "name": "Watermelon", "image": "../../images/Seeds/Watermelon.webp" },
-    { "name": "Pineapple", "image": "../../images/Seeds/Pineapple.webp" }
+    { "name": "Pineapple", "image": "../../images/Seeds/Pineapple.webp" },
+    { "name": "Bluelight Orchid", "image": "../../images/Seeds/Bluelight Orchid.webp" }
   ],
   "Gears": [
     { "name": "Watering Can", "image": "../../images/Gears/Watering Can.webp" },
@@ -28,8 +32,8 @@
     { "name": "Favorite Tool", "image": "../../images/Gears/Favorite Tool.webp" },
     { "name": "Super Sprinkler", "image": "../../images/Gears/Super Sprinkler.webp" },
     { "name": "Magnifying Glass", "image": "../../images/Gears/Magnifying Glass.webp" },
-    { "name": "Reverter", "image": "../../images/Seeds/Reverter.webp" }, 
+    { "name": "Reverter", "image": "../../images/Seeds/Reverter.webp" },
     { "name": "Super Watering Can", "image": "../../images/Gears/Super Watering Can.webp" }
   ],
   "message": "Share macro since its op!"
-}    
+}
